@@ -1,0 +1,56 @@
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+D:\MyResources\PRN222\FuNewsArticle_WPF\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll

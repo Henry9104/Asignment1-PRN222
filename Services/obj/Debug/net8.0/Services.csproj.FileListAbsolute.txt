@@ -1,0 +1,76 @@
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\bin\Debug\net8.0\Services.deps.json
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\bin\Debug\net8.0\Services.dll
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\bin\Debug\net8.0\Services.pdb
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\bin\Debug\net8.0\BusinessObjects.dll
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\bin\Debug\net8.0\DataAccessObjects.dll
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\bin\Debug\net8.0\Repositories.dll
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\bin\Debug\net8.0\BusinessObjects.pdb
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\bin\Debug\net8.0\Repositories.pdb
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\Services.csproj.AssemblyReference.cache
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\Services.AssemblyInfoInputs.cache
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\Services.AssemblyInfo.cs
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\Services.csproj.CoreCompileInputs.cache
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\Services.csproj.Up2Date
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\Services.dll
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\refint\Services.dll
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\Services.pdb
+D:\FPT\PRN FPT\PRN221\TranGiaPhu_SE1706_Fall2024_A01\Services\obj\Debug\net8.0\ref\Services.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\bin\Debug\net8.0\Services.deps.json
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\bin\Debug\net8.0\Services.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\bin\Debug\net8.0\Services.pdb
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\bin\Debug\net8.0\BusinessObjects.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\bin\Debug\net8.0\DataAccessObjects.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\bin\Debug\net8.0\Repositories.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\bin\Debug\net8.0\BusinessObjects.pdb
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\bin\Debug\net8.0\Repositories.pdb
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\Services.csproj.AssemblyReference.cache
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\Services.AssemblyInfoInputs.cache
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\Services.AssemblyInfo.cs
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\Services.csproj.CoreCompileInputs.cache
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\Services.csproj.Up2Date
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\Services.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\refint\Services.dll
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\Services.pdb
+D:\MyResources\PRN222\WPF-FU-NEWS-MANAGEMENT-SYSTEM\Services\obj\Debug\net8.0\ref\Services.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\bin\Debug\net8.0\Services.deps.json
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\bin\Debug\net8.0\Services.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\bin\Debug\net8.0\Services.pdb
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\bin\Debug\net8.0\BusinessObjects.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\bin\Debug\net8.0\DataAccessObjects.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\bin\Debug\net8.0\Repositories.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\bin\Debug\net8.0\BusinessObjects.pdb
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\bin\Debug\net8.0\Repositories.pdb
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\Services.csproj.AssemblyReference.cache
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\Services.AssemblyInfoInputs.cache
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\Services.AssemblyInfo.cs
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\Services.csproj.CoreCompileInputs.cache
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\Services.csproj.Up2Date
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\Services.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\refint\Services.dll
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\Services.pdb
+D:\MyResources\PRN222\FuNewsArticle_WPF\Services\obj\Debug\net8.0\ref\Services.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\bin\Debug\net8.0\Services.deps.json
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\bin\Debug\net8.0\Services.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\bin\Debug\net8.0\Services.pdb
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\bin\Debug\net8.0\BusinessObjects.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\bin\Debug\net8.0\DataAccessObjects.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\bin\Debug\net8.0\Repositories.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\bin\Debug\net8.0\BusinessObjects.pdb
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\bin\Debug\net8.0\Repositories.pdb
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\bin\Debug\net8.0\DataAccessObjects.pdb
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\Services.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\Services.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\Services.AssemblyInfo.cs
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\Services.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\Services.csproj.Up2Date
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\Services.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\refint\Services.dll
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\Services.pdb
+C:\Users\ADMIN\Downloads\FuNewsArticle_WPF\Assignment1\FUNewsManagementSystem\Services\obj\Debug\net8.0\ref\Services.dll
